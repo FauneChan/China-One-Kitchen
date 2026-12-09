@@ -42,7 +42,7 @@ body, html {
 }
 
 .logo {
-  width: 100px;
+  width: 75px;
   margin-right: 10px;
   height: auto;
 }
@@ -730,16 +730,14 @@ margin:40px auto;
 
 }
 
-.menu-item2{
+.menu-item2 {
   color: rgb(255, 123, 0);
   font-size: 20px;
   font-weight: bold;
   font-style: italic;
   text-decoration: none;
-  position: relative;
   display: block;
-  top: -80px;  /* same height as your fixed header */
-  padding-top: 100px;
+  scroll-margin-top: 80px; /* 按固定页眉的实际高度调整 */
 }
 
 .menu-items-card {
@@ -761,6 +759,21 @@ margin:40px auto;
   box-shadow: 6px 6px 16px rgba(255, 255, 255, 0.4); /* Shadow on hover */
   z-index: 998;
 }
+
+
+
+
+/* 放在现有 CSS 的末尾 */
+@media (max-width: 600px) {
+  .menu-table td,
+  .menu-table td .price {
+    font-size: 25px;
+    line-height: 1.4;
+  }
+}
+
+
+
 
 
 @media (max-width: 768px) {
@@ -962,7 +975,7 @@ border-radius: 10px;
 
   button.collapse-btn {
 
-    font-size: 15px;
+    font-size: px;
   }
   #menu-btn{
 
@@ -1225,4 +1238,312 @@ html {
 /* Highlight price */
 .menu-items-card tr:target .price {
   color: #8b3500;
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  /* 表格里的表头、菜名和价格 */
+  .menu-items-card th,
+  .menu-items-card td,
+  .menu-items-card td .price {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  /* 菜单按钮 */
+  .menu-item {
+    font-size: 17px;
+  }
+
+  /* 分类链接 */
+  .category-grid a {
+    font-size: 18px;
+  }
+
+  /* 顶部展开的菜单链接 */
+  .menu-part a {
+    font-size: 15px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.top-bar .call-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-end;
+  gap: 7px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 153, 51, 0.45);
+  border-radius: 999px;
+  background: rgba(255, 153, 51, 0.10);
+  color: #fff2e1;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.top-bar .call-link i {
+  margin: 0;
+  color: #ffad58;
+  font-size: 14px;
+}
+
+.top-bar .call-link:hover {
+  background: rgba(255, 153, 51, 0.22);
+}
+
+@media (max-width: 768px) {
+  .top-bar .call-link {
+    font-size: 14px;
+  }
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .logo {
+    width: 48px;
+    height: auto;
+  }
+}
+
+
+
+
+
+
+.top-bar .top-info {
+  margin-top: 0;
+}
+
+.top-bar .phone-and-about {
+  display: grid;
+  grid-template-columns: 44px auto;
+  gap: 6px;
+  width: max-content;
+}
+
+.top-bar .phone-section {
+  grid-column: 1 / -1;
+}
+
+.top-bar .call-link,
+.top-bar #menuButton,
+.top-bar #menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 1px solid rgba(255, 173, 88, 0.35);
+  border-radius: 8px;
+  background: rgba(255, 173, 88, 0.08);
+  color: #ffcb91;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.top-bar .call-link {
+  align-self: stretch;
+  color: #fff2e1;
+}
+
+.top-bar #menuButton {
+  grid-column: 1;
+  grid-row: 2;
+  padding: 0;
+  font-size: 19px;
+}
+
+.top-bar #menu-btn {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+
+
+
+
+#specials {
+  padding-bottom: 0;
+}
+
+#specials > .specials-section {
+  margin-bottom: 0;
+}
+
+#combo {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+#combo > .specials-section {
+  margin-top: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.menu-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  width: min(92%, 1120px);
+  align-self: center;
+}
+
+.menu-photo-slot {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+div.menu-photo-slot {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+}
+
+@media (max-width: 768px) {
+  .menu-photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 让菜单卡片和两组照片从同一条边线开始 */
+#specials,
+#combo {
+  padding-inline: 0;
+}
+
+#specials > .specials-section,
+#combo > .specials-section,
+.menu-photo-grid {
+  width: calc(100% - clamp(24px, 3vw, 48px));
+  max-width: none;
+  margin-inline: auto;
+}
+
+/* 午餐照片在两块菜单之间留一点空间 */
+#specials + .menu-photo-grid {
+  margin-block: clamp(24px, 4vw, 48px);
+}
+
+/* Combo、套餐照片、Party Trays 依次往下排 */
+#combo {
+  flex-direction: column;
+  gap: clamp(24px, 4vw, 48px);
+}
+
+#combo > .specials-section:first-child {
+  margin-bottom: 0;
+}
+
+
+
+
+@media (max-width: 768px) {
+  #specials .specials-columns,
+  #combo .specials-columns {
+    gap: 0;
+  }
+}
+
+
+
+
+.menu-section .menu-header {
+  max-width: none;
+  margin: 12px 0 24px;
+  border: 0;
+  background: transparent;
+  color: #ffd08a;
+  font-family: inherit;
+  font-size: clamp(22px, 4vw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.menu-section .menu-header::after {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 2px;
+  margin: 10px auto 0;
+  border-radius: 2px;
+  background: #ff9c43;
+}
+
+
+
+
+
+@media (max-width: 768px) and (orientation: portrait) {
+  #specials {
+    margin-top: 92px;
+    padding-top: 0;
+  }
+
+  #specials > .specials-section {
+    margin-top: 0;
+  }
 }
